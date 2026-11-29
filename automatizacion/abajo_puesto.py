@@ -254,7 +254,13 @@ def texto_352(j, armado):
     primeras = [k for k in ("lado", "goals", "pases", "duelos", "recoveries", "passes_into_final_third", "chances_created")
                 if not (k == "lado" and "lado" in claves)]
     partido = lista([hs.get(k) for k in primeras if hs.get(k)][:4])
-    lado = {"izquierda": " por izquierda", "derecha": " por derecha"}.get(info.get("lado"), "")
+    # el lado es el de su puesto en el 3-5-2 de la cuenta (campo "zona" de jugadores.json), no por dónde jugó ese partido;
+    # si su zona no es un costado, se usa el lado por el que jugó
+    zona = j.get("zona") if j.get("zona") in ("izquierda", "derecha") else info.get("lado")
+    lado = {"izquierda": " por izquierda", "derecha": " por derecha"}.get(zona, "")
+    if info.get("lado") and info["lado"] != zona:
+        # jugó del otro lado: "73% de sus acciones por la izquierda" no sirve para mostrarlo de carrilero por derecha
+        claves = [k for k in claves if k != "lado"]
     rol = plantilla.format(lado=lado, hechos=lista([hs[k] for k in claves if hs.get(k)][:3])) if plantilla else ""
     # sin puesto conocido (por ejemplo, un suplente en el respaldo) no se dice "de titular": va lo que hizo y nada más
     puesto = info.get("puesto")

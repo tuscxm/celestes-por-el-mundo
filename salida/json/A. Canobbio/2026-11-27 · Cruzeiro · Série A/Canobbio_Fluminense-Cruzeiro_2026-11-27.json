@@ -97,7 +97,7 @@
     {
      "dorsal": "17",
      "nombre": "Canobbio",
-     "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/canobbio.png",
+     "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/fijas/canobbio.png",
      "estrellas": 2,
      "yo": true,
      "roja": null,
@@ -134,7 +134,7 @@
     }
    ]
   ],
-  "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/canobbio.png",
+  "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/fijas/canobbio.png",
   "foto": null,
   "generales": [
    [

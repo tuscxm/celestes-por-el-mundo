@@ -234,6 +234,11 @@ def _agrandar(im, lado=600):
 
 
 def cara(pid, carpeta, clave=None):
+    # cara arreglada a mano (automatizacion/caras/fijas/<clave>.png): se usa siempre y no se vuelve a recortar,
+    # porque el recorte automático de esa foto sale mal (ej.: canobbio, fondo blanco entre el pelo)
+    fija = os.path.join(AQUI, "caras", "fijas", f"{clave}.png") if clave else None
+    if fija and os.path.exists(fija):
+        return fija
     os.makedirs(carpeta, exist_ok=True)
     ruta = os.path.join(carpeta, f"cara_{pid}.png")
     if os.path.exists(ruta):
