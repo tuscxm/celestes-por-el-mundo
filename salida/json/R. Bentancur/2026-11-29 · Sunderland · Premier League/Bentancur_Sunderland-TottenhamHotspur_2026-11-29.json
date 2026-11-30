@@ -1,0 +1,494 @@
+[
+ {
+  "archivo": "Bentancur_Sunderland-TottenhamHotspur_2026-11-29",
+  "nombre": "RODRIGO BENTANCUR",
+  "apellido": "Bentancur",
+  "dorsal": "30",
+  "local": "Sunderland",
+  "visita": "Tottenham Hotspur",
+  "goles_local": 0,
+  "goles_visita": 2,
+  "escudo_local": "/home/user/celestes-por-el-mundo/automatizacion/escudos/fotmob_8472.png",
+  "escudo_visita": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_bentancur.png",
+  "escudo_club": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_bentancur.png",
+  "meta": "PREMIER LEAGUE · JORNADA 12 · 29 NOVIEMBRE 2026",
+  "condicion": "TITULAR",
+  "minutos": "90’",
+  "nota": "7.3",
+  "estrellas": 4,
+  "tema": {
+   "c1": "#1d2f6f",
+   "c2": "#060b22",
+   "acento": "#f3f6f3"
+  },
+  "sustitucion": null,
+  "formacion": "4-2-3-1",
+  "once": [
+   [
+    {
+     "dorsal": "31",
+     "nombre": "Kinský",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "3",
+     "nombre": "Robertson",
+     "cara": null,
+     "estrellas": 5,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "37",
+     "nombre": "van de Ven",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": 1
+    },
+    {
+     "dorsal": "6",
+     "nombre": "van Hecke",
+     "cara": null,
+     "estrellas": 5,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "14",
+     "nombre": "Gray",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "30",
+     "nombre": "Bentancur",
+     "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/bentancur.png",
+     "estrellas": 4,
+     "yo": true,
+     "roja": null,
+     "amarillas": 1
+    },
+    {
+     "dorsal": "16",
+     "nombre": "Tonali",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "22",
+     "nombre": "Marmoush",
+     "cara": null,
+     "estrellas": 3,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "10",
+     "nombre": "Maddison",
+     "cara": null,
+     "estrellas": 5,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "20",
+     "nombre": "Kudus",
+     "cara": null,
+     "estrellas": 3,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "19",
+     "nombre": "Solanke",
+     "cara": null,
+     "estrellas": 2,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ]
+  ],
+  "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/bentancur.png",
+  "foto": null,
+  "generales": [
+   [
+    "Goles",
+    "0",
+    false
+   ],
+   [
+    "Asistencias",
+    "0",
+    false
+   ],
+   [
+    "Toques",
+    "76",
+    false
+   ],
+   [
+    "Duelos ganados",
+    "3/11",
+    false
+   ],
+   [
+    "Duelos aéreos ganados",
+    "3/6",
+    false
+   ],
+   [
+    "Faltas cometidas",
+    "4",
+    false
+   ],
+   [
+    "Tarjetas",
+    "1[A] · 0[R]",
+    false
+   ]
+  ],
+  "pos_titulo": "COMO MEDIOCENTRO",
+  "posicion": [
+   [
+    "Pases precisos",
+    "66/68",
+    false
+   ],
+   [
+    "Precisión de pase",
+    "97%",
+    false
+   ],
+   [
+    "Pases al último tercio",
+    "9",
+    true
+   ],
+   [
+    "Pases clave",
+    "1",
+    false
+   ],
+   [
+    "Pases largos precisos",
+    "1/1",
+    false
+   ],
+   [
+    "Recuperaciones",
+    "4",
+    false
+   ],
+   [
+    "Intercepciones",
+    "0",
+    false
+   ],
+   [
+    "Entradas",
+    "0",
+    false
+   ],
+   [
+    "Despejes",
+    "3",
+    false
+   ],
+   [
+    "Tarjetas",
+    "1[A] · 0[R]",
+    false
+   ]
+  ],
+  "extra": {
+   "titulo": "TEMPORADA",
+   "sub": "26/27",
+   "filas": [
+    [
+     "PREMIER LEAGUE",
+     " ",
+     false
+    ],
+    [
+     "PJ (tit.) · Min.",
+     "8 (5) · 499",
+     false
+    ],
+    [
+     "Nota media",
+     "6.60",
+     false
+    ],
+    [
+     "Goles · Asist.",
+     "0 · 0",
+     false
+    ],
+    [
+     "Tarjetas",
+     "1[A] · 1[R]",
+     false
+    ]
+   ]
+  },
+  "heat_img": "mapas/bentancur_2026-11-29.png",
+  "heat_horizontal": true,
+  "zona": {
+   "titulo": "POR EL CENTRO",
+   "filas": [
+    [
+     "Acciones",
+     "51/91 (56%)",
+     true
+    ]
+   ]
+  },
+  "perfil": [
+   [
+    "DORSAL",
+    "30"
+   ],
+   [
+    "EDAD",
+    "29 años"
+   ],
+   [
+    "ALTURA",
+    "1,87 m"
+   ],
+   [
+    "PIE",
+    "Ambidiestro"
+   ],
+   [
+    "POSICIÓN",
+    "Mediocentro"
+   ]
+  ],
+  "roja": null,
+  "abajo": {
+   "su_partido": [
+    [
+     "Goles",
+     "0",
+     false
+    ],
+    [
+     "Asistencias",
+     "0",
+     false
+    ],
+    [
+     "Toques",
+     "76",
+     false
+    ],
+    [
+     "Pases precisos",
+     "66/68 (97%)",
+     false
+    ],
+    [
+     "Duelos ganados",
+     "3/11 (27%)",
+     false
+    ],
+    [
+     "Duelos aéreos ganados",
+     "3/6 (50%)",
+     false
+    ],
+    [
+     "Recuperaciones",
+     "4",
+     false
+    ],
+    [
+     "Intercepciones",
+     "0",
+     false
+    ],
+    [
+     "Entradas",
+     "0",
+     false
+    ],
+    [
+     "Despejes",
+     "3",
+     false
+    ],
+    [
+     "Faltas cometidas",
+     "4",
+     false
+    ],
+    [
+     "Pérdidas de balón",
+     "0",
+     false
+    ],
+    [
+     "Tarjetas",
+     "1[A] · 0[R]",
+     false
+    ]
+   ],
+   "esperados": [
+    [
+     "ESPERADOS",
+     " "
+    ],
+    [
+     "Goles esperados (xG)",
+     "0,10",
+     false
+    ],
+    [
+     "xG sin penales",
+     "0,10",
+     false
+    ],
+    [
+     "xG de sus remates al arco",
+     "0,37",
+     false
+    ],
+    [
+     "Asistencias esperadas (xA)",
+     "0,03",
+     false
+    ],
+    [
+     "xG + xA",
+     "0,13",
+     false
+    ]
+   ],
+   "mas": [
+    [
+     "MÁS DEL PARTIDO",
+     " "
+    ],
+    [
+     "Remates arco/fuera/bloq.",
+     "1 · 0 · 0",
+     false
+    ],
+    [
+     "Ocasiones creadas",
+     "1",
+     false
+    ],
+    [
+     "Pases al último tercio",
+     "9",
+     false
+    ],
+    [
+     "Toques en el área rival",
+     "3",
+     false
+    ],
+    [
+     "Fuera de juego",
+     "1",
+     false
+    ],
+    [
+     "Lo regatearon",
+     "1",
+     false
+    ],
+    [
+     "Remates que tapó",
+     "0",
+     false
+    ]
+   ],
+   "perfil": {
+    "titulo": "PERFIL DE MEDIOCENTRO",
+    "filas": [
+     [
+      "Pases precisos",
+      "66/68 (97%)",
+      true
+     ],
+     [
+      "Pases largos precisos",
+      "1/1 (100%)",
+      true
+     ],
+     [
+      "Pases que rompen líneas",
+      "8",
+      true
+     ],
+     [
+      "Recuperaciones",
+      "4",
+      false
+     ],
+     [
+      "Duelos en el piso",
+      "0/5 (0%)",
+      false
+     ]
+    ]
+   },
+   "heat_img": "mapas/bentancur_2026-11-29.png",
+   "lados": {
+    "izquierda": 31,
+    "centro": 56,
+    "derecha": 13
+   },
+   "campo_rival": 51,
+   "zona": {
+    "titulo": "SU ZONA: POR EL CENTRO",
+    "filas": [
+     [
+      "Acciones",
+      "51/91 (56%)",
+      true
+     ],
+     [
+      "En campo rival",
+      "25/51 (49%)",
+      false
+     ],
+     [
+      "Remates · al arco",
+      "1 · 1",
+      false
+     ]
+    ]
+   }
+  }
+ }
+]
