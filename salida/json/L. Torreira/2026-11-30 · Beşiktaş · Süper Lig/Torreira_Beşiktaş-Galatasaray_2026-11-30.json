@@ -1,0 +1,504 @@
+[
+ {
+  "archivo": "Torreira_Beşiktaş-Galatasaray_2026-11-30",
+  "nombre": "LUCAS TORREIRA",
+  "apellido": "Torreira",
+  "dorsal": "34",
+  "local": "Beşiktaş",
+  "visita": "Galatasaray",
+  "goles_local": 1,
+  "goles_visita": 1,
+  "escudo_local": "/home/user/celestes-por-el-mundo/automatizacion/escudos/fotmob_10188.png",
+  "escudo_visita": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_torreira.png",
+  "escudo_club": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_torreira.png",
+  "meta": "SÜPER LIG · JORNADA 13 · 30 NOVIEMBRE 2026",
+  "condicion": "TITULAR",
+  "minutos": "68’",
+  "nota": "7.1",
+  "estrellas": 3,
+  "tema": {
+   "c1": "#a90432",
+   "c2": "#3a0412",
+   "acento": "#fdb912"
+  },
+  "sustitucion": null,
+  "formacion": "4-2-3-1",
+  "once": [
+   [
+    {
+     "dorsal": "1",
+     "nombre": "Çakır",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "4",
+     "nombre": "Jakobs",
+     "cara": null,
+     "estrellas": 2,
+     "yo": false,
+     "roja": null,
+     "amarillas": 1
+    },
+    {
+     "dorsal": "42",
+     "nombre": "Bardakci",
+     "cara": null,
+     "estrellas": 2,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "6",
+     "nombre": "Sánchez",
+     "cara": null,
+     "estrellas": 3,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "90",
+     "nombre": "Singo",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": 1
+    }
+   ],
+   [
+    {
+     "dorsal": "99",
+     "nombre": "Lemina",
+     "cara": null,
+     "estrellas": 1,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "34",
+     "nombre": "Torreira",
+     "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/torreira.png",
+     "estrellas": 3,
+     "yo": true,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "17",
+     "nombre": "Elmalı",
+     "cara": null,
+     "estrellas": 2,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "83",
+     "nombre": "Batrakov",
+     "cara": null,
+     "estrellas": 3,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "11",
+     "nombre": "Akgün",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "53",
+     "nombre": "Yılmaz",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": 1
+    }
+   ]
+  ],
+  "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/torreira.png",
+  "foto": null,
+  "generales": [
+   [
+    "Goles",
+    "0",
+    false
+   ],
+   [
+    "Asistencias",
+    "0",
+    false
+   ],
+   [
+    "Toques",
+    "35",
+    false
+   ],
+   [
+    "Duelos aéreos ganados",
+    "2/2",
+    false
+   ],
+   [
+    "Faltas cometidas",
+    "0",
+    false
+   ],
+   [
+    "Tarjetas",
+    "0[A] · 0[R]",
+    false
+   ]
+  ],
+  "pos_titulo": "COMO MEDIOCENTRO",
+  "posicion": [
+   [
+    "Pases precisos",
+    "17/24",
+    false
+   ],
+   [
+    "Precisión de pase",
+    "71%",
+    false
+   ],
+   [
+    "Pases al último tercio",
+    "4",
+    true
+   ],
+   [
+    "Pases clave",
+    "0",
+    false
+   ],
+   [
+    "Pases largos precisos",
+    "1/3",
+    false
+   ],
+   [
+    "Recuperaciones",
+    "2",
+    false
+   ],
+   [
+    "Intercepciones",
+    "0",
+    false
+   ],
+   [
+    "Entradas",
+    "4",
+    false
+   ],
+   [
+    "Despejes",
+    "0",
+    false
+   ],
+   [
+    "Tarjetas",
+    "0[A] · 0[R]",
+    false
+   ]
+  ],
+  "extra": {
+   "titulo": "TEMPORADA",
+   "sub": "26/27",
+   "filas": [
+    [
+     "SÜPER LIG",
+     " ",
+     false
+    ],
+    [
+     "PJ (tit.) · Min.",
+     "12 (12) · 935",
+     false
+    ],
+    [
+     "Nota media",
+     "7.46",
+     false
+    ],
+    [
+     "Goles · Asist.",
+     "2 · 3",
+     false
+    ],
+    [
+     "Tarjetas",
+     "0[A] · 1[R]",
+     false
+    ],
+    [
+     "CHAMPIONS LEAGUE",
+     " ",
+     false
+    ],
+    [
+     "PJ (tit.) · Min.",
+     "5 (5) · 435",
+     false
+    ],
+    [
+     "Nota media",
+     "6.96",
+     false
+    ],
+    [
+     "Goles · Asist.",
+     "0 · 0",
+     false
+    ],
+    [
+     "Tarjetas",
+     "1[A] · 0[R]",
+     false
+    ]
+   ]
+  },
+  "heat_img": "mapas/torreira_2026-11-30.png",
+  "heat_horizontal": true,
+  "zona": {
+   "titulo": "POR EL CENTRO",
+   "filas": [
+    [
+     "Acciones",
+     "22/40 (55%)",
+     true
+    ]
+   ]
+  },
+  "perfil": [
+   [
+    "DORSAL",
+    "34"
+   ],
+   [
+    "EDAD",
+    "30 años"
+   ],
+   [
+    "ALTURA",
+    "1,68 m"
+   ],
+   [
+    "PIE",
+    "Derecho"
+   ],
+   [
+    "POSICIÓN",
+    "Mediocentro"
+   ]
+  ],
+  "roja": null,
+  "abajo": {
+   "su_partido": [
+    [
+     "Goles",
+     "0",
+     false
+    ],
+    [
+     "Asistencias",
+     "0",
+     false
+    ],
+    [
+     "Toques",
+     "35",
+     false
+    ],
+    [
+     "Pases precisos",
+     "17/24 (71%)",
+     false
+    ],
+    [
+     "Duelos ganados",
+     "8/8 (100%)",
+     false
+    ],
+    [
+     "Duelos aéreos ganados",
+     "2/2 (100%)",
+     false
+    ],
+    [
+     "Recuperaciones",
+     "2",
+     false
+    ],
+    [
+     "Intercepciones",
+     "0",
+     false
+    ],
+    [
+     "Entradas",
+     "4",
+     false
+    ],
+    [
+     "Despejes",
+     "0",
+     false
+    ],
+    [
+     "Faltas cometidas",
+     "0",
+     false
+    ],
+    [
+     "Faltas recibidas",
+     "2",
+     false
+    ],
+    [
+     "Pérdidas de balón",
+     "0",
+     false
+    ],
+    [
+     "Tarjetas",
+     "0[A] · 0[R]",
+     false
+    ]
+   ],
+   "esperados": [
+    [
+     "ESPERADOS",
+     " "
+    ],
+    [
+     "Goles esperados (xG)",
+     "0,18",
+     false
+    ],
+    [
+     "xG sin penales",
+     "0,18",
+     false
+    ],
+    [
+     "Asistencias esperadas (xA)",
+     "0,01",
+     false
+    ],
+    [
+     "xG + xA",
+     "0,19",
+     false
+    ]
+   ],
+   "mas": [
+    [
+     "MÁS DEL PARTIDO",
+     " "
+    ],
+    [
+     "Remates arco/fuera/bloq.",
+     "0 · 2 · 0",
+     false
+    ],
+    [
+     "Ocasiones creadas",
+     "0",
+     false
+    ],
+    [
+     "Pases al último tercio",
+     "4",
+     false
+    ],
+    [
+     "Toques en el área rival",
+     "2",
+     false
+    ],
+    [
+     "Lo regatearon",
+     "0",
+     false
+    ],
+    [
+     "Remates que tapó",
+     "0",
+     false
+    ]
+   ],
+   "perfil": {
+    "titulo": "PERFIL DE MEDIOCENTRO",
+    "filas": [
+     [
+      "Pases precisos",
+      "17/24 (71%)",
+      false
+     ],
+     [
+      "Pases largos precisos",
+      "1/3 (33%)",
+      false
+     ],
+     [
+      "Recuperaciones",
+      "2",
+      false
+     ],
+     [
+      "Duelos en el piso",
+      "6/6 (100%)",
+      true
+     ]
+    ]
+   },
+   "heat_img": "mapas/torreira_2026-11-30.png",
+   "lados": {
+    "izquierda": 5,
+    "centro": 55,
+    "derecha": 40
+   },
+   "campo_rival": 52,
+   "zona": {
+    "titulo": "SU ZONA: POR EL CENTRO",
+    "filas": [
+     [
+      "Acciones",
+      "22/40 (55%)",
+      true
+     ],
+     [
+      "En campo rival",
+      "10/22 (45%)",
+      false
+     ],
+     [
+      "Remates · al arco",
+      "2 · 0",
+      false
+     ]
+    ]
+   }
+  }
+ }
+]
