@@ -76,27 +76,54 @@ def dibujo_lineas(dib):
     return [[i for _, i in sorted(filas[y])] for y in sorted(filas)]
 
 
+LINEA_PUESTO = {"arquero": "arco", "defensor central": "defensa", "lateral derecho": "defensa", "lateral izquierdo": "defensa",
+                "mediocentro": "medio", "enganche": "medio", "volante por derecha": "medio", "volante por izquierda": "medio",
+                "delantero": "ataque"}
+
+
 def donde_jugo(d, fid):
     """Puesto del partido y qué lleva en TOTALES, con lo que trae FotMob (sin suponer).
-    Titular: su positionId y su lugar en el dibujo. Suplente: su puesto habitual (FotMob no da dónde entró)."""
+    Titular: su positionId y su lugar en el dibujo.
+    Suplente: el lugar en el dibujo del titular por el que entró (heredado); si entró por otro suplente o no se sabe
+    por quién, su puesto habitual. En los dos casos abajo_puesto.py lo confirma o lo corrige con el mapa de calor."""
     ls = dibujo_lineas(d.get("dibujo"))
-    linea_i = next((k for k, l in enumerate(ls) if fid in l), None) if d.get("titular") else None
-    r = puesto(d.get("posicion_id")) if d.get("titular") else ""
+    # de quién es el lugar en el dibujo: el suyo si fue titular; si entró, el del titular que salió
+    lugar, pos_id, heredado = None, None, None
+    if d.get("titular"):
+        lugar, pos_id = fid, d.get("posicion_id")
+    else:
+        por = str((d.get("entro") or {}).get("por_id") or "")
+        if por and por in (d.get("dibujo") or {}):
+            lugar, pos_id, heredado = por, (d["dibujo"][por] or {}).get("pos"), (d.get("entro") or {}).get("por") or "?"
+    linea_i = next((k for k, l in enumerate(ls) if lugar in l), None) if lugar else None
+    r = puesto(pos_id) if lugar else ""
     por_afuera = enganche = False
     if linea_i is not None:
         l = ls[linea_i]
         # en una línea de 4 volantes (ni la de defensa ni la de ataque), los de las puntas son volantes por banda
-        if 2 <= linea_i <= len(ls) - 2 and len(l) == 4 and fid in (l[0], l[-1]):
+        if 2 <= linea_i <= len(ls) - 2 and len(l) == 4 and lugar in (l[0], l[-1]):
             por_afuera = True
-            r = "volante por derecha" if fid == l[0] else "volante por izquierda"
+            r = "volante por derecha" if lugar == l[0] else "volante por izquierda"
         enganche = len(ls) >= 5 and linea_i == len(ls) - 2
+    if heredado and not r:
+        heredado = None
     habitual = False
+    cruce = None
+    su_puesto = "" if d.get("titular") else (PUESTO_PRINCIPAL.get(d.get("puesto_principal"))
+                                             or {0: "arquero", 1: "", 2: "", 3: "delantero"}.get(d.get("puesto_habitual"), ""))
+    if heredado and su_puesto and LINEA_PUESTO.get(su_puesto) != LINEA_PUESTO.get(r):
+        # entró por uno de otra línea (un enganche por un extremo, un volante por un central): seguro hubo enroque
+        # y no ocupó ese lugar; va su puesto habitual y el mapa de calor lo confirma o lo corrige
+        cruce = f"Entró por {heredado} ({r}), que no es de su línea: va su puesto habitual ({su_puesto})"
+        r, heredado, por_afuera, enganche = "", None, False, False
     if not r and not d.get("titular"):
-        r = PUESTO_PRINCIPAL.get(d.get("puesto_principal")) or {0: "arquero", 1: "", 2: "", 3: "delantero"}.get(d.get("puesto_habitual"), "")
+        r = su_puesto
         habitual = bool(r)
+        pos_id = d.get("posicion_id")
     # los 4 más adelantados del equipo (por línea del dibujo)
     adelantados = [i for l in reversed(ls[1:]) for i in l][:4] if ls else []
-    return {"puesto": r, "enganche": enganche, "por_afuera": por_afuera, "adelantado": fid in adelantados, "habitual": habitual}
+    return {"puesto": r, "enganche": enganche, "por_afuera": por_afuera, "adelantado": (lugar or fid) in adelantados,
+            "habitual": habitual, "heredado": heredado, "posicion_id": pos_id, "titular": bool(d.get("titular")), "cruce": cruce}
 
 
 def stats_como_sofascore(st):
@@ -189,8 +216,12 @@ def armar(j, fechas, salida, proc_path, forzar=False):
             dj = donde_jugo(d, fid)
             b.update({"titular": bool(d.get("titular")), "minutos": d["minutos"], "dorsal": d.get("dorsal"),
                       "posicion": dj["puesto"], "formacion": d.get("formacion") or ""})
-            if dj["habitual"]:
+            if dj["cruce"]:
+                b["avisos"].append(dj["cruce"])
+            elif dj["habitual"]:
                 b["avisos"].append(f"Entró de suplente: el puesto ({dj['puesto']}) es su puesto habitual, no se sabe dónde entró")
+            elif dj["heredado"]:
+                b["avisos"].append(f"Entró por {dj['heredado']}: toma su lugar en el dibujo ({dj['puesto']})")
             if d.get("entro") and not d.get("titular"):
                 b["entro"] = {"minuto": d["entro"]["minuto"], "por": d["entro"]["por"]}
             ao = af.get("notas_once") or {}
@@ -343,6 +374,10 @@ def armar(j, fechas, salida, proc_path, forzar=False):
                     b["abajo"] = ap["abajo"]
                     b["heat_img"] = ap["abajo"].get("heat_img") or b.get("heat_img")
                     b["texto_352"] = abajo_puesto.texto_352(j, ap)
+                    if ap["info"].get("cambio"):
+                        # el mapa de calor dejó claro que jugó en otro puesto: va ese (título, perfil y texto)
+                        b["posicion"] = ap["info"]["puesto"]
+                        b["avisos"].append(ap["info"]["cambio"])
             except Exception as ex:
                 b["avisos"].append(f"No se pudo armar la parte de abajo por puesto ({type(ex).__name__}: {ex}); sale con el diseño anterior")
             if not b["posicion"]: b["avisos"].append("No se pudo saber el puesto en el que jugó")

@@ -629,6 +629,11 @@ def armar_partido(j, e, salida, plantilla_fig, extra=None):
         if ap:
             abajo, texto_352 = ap["abajo"], abajo_puesto.texto_352(j, ap)
             mapa = ap["abajo"].get("heat_img") or mapa
+            if ap["info"].get("cambio"):
+                # el mapa de calor dejó claro que jugó en otro puesto: va ese (título, perfil, cambio y texto)
+                pos_titulo = "COMO " + ap["info"]["puesto"].upper()
+                perfil = [["POSICIÓN", pos_titulo.replace("COMO ", "").title()] if f[0] == "POSICIÓN" else f for f in perfil]
+                avisos.append(ap["info"]["cambio"])
     except Exception as ex:
         avisos.append(f"No se pudo armar la parte de abajo por puesto ({type(ex).__name__}: {ex}); sale con el diseño anterior")
     d = {"archivo": archivo, "nombre": j["placa"], "apellido": apellido_placa(player, j["placa"]), "dorsal": dorsal,

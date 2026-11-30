@@ -160,6 +160,33 @@ def zonas(calor, remates):
     return lado, filas, pct, round(sum(1 for q in calor if q["x"] > 50) * 100 / n)
 
 
+# Puesto según el mapa de calor: misma línea (defensa o medio), del lado donde más jugó
+LINEA = {"defensor central": "defensa", "lateral derecho": "defensa", "lateral izquierdo": "defensa",
+         "mediocentro": "medio", "enganche": "medio", "volante por derecha": "medio", "volante por izquierda": "medio"}
+POR_LADO = {"defensa": {"derecha": "lateral derecho", "centro": "defensor central", "izquierda": "lateral izquierdo"},
+            "medio": {"derecha": "volante por derecha", "centro": "mediocentro", "izquierda": "volante por izquierda"}}
+
+
+def umbral_mapa(dj):
+    """Cuánto tiene que pesar un lado del mapa para cambiar el puesto: poco si es su puesto habitual (no se sabe dónde
+    entró), más si heredó el lugar del titular que salió, y mucho si fue titular (el puesto sale del dibujo)."""
+    if dj.get("habitual"): return 50
+    if dj.get("heredado"): return 65
+    return 75
+
+
+def puesto_por_mapa(puesto, pct, umbral, formacion=""):
+    """Si el mapa de calor deja muy claro por dónde jugó y no coincide con el puesto, el puesto es el del mapa (en la
+    misma línea). Los delanteros no se tocan; con línea de tres o de cinco atrás, los centrales tampoco."""
+    linea = LINEA.get(puesto)
+    if not linea or not pct: return puesto
+    lado = max(pct, key=pct.get)
+    if pct[lado] < umbral: return puesto
+    if lado == "centro" and puesto in ("mediocentro", "enganche"): return puesto
+    if puesto == "defensor central" and str(formacion or "")[:1] in ("3", "5"): return puesto
+    return POR_LADO[linea][lado]
+
+
 def armar(j, p, dj, salida, mapa_rel, filas_base, calor=None):
     """Datos de la parte de abajo para render_v3 ("abajo") y lo que necesita el texto del posteo.
     p: partido de FotMob del jugador; dj: respaldo_auto.donde_jugo(p, fotmob_id); mapa_rel: ruta del mapa (relativa a salida);
@@ -168,22 +195,38 @@ def armar(j, p, dj, salida, mapa_rel, filas_base, calor=None):
     st = p.get("stats") or {}
     if not st:
         return None
-    tipo = tipo_perfil(dj, p.get("posicion_id"))
-    pf, ya = filas_perfil(tipo, st) if tipo else ([], set())
-    esp, mas = esperados(st, ya | ({"area"} if tipo == "delantero" else set()))
-    ab = {"su_partido": su_partido(st, filas_base), "esperados": esp, "mas": mas,
-          "perfil": {"titulo": PERFILES[tipo], "filas": pf} if pf else None}
     calor = calor if calor is not None else (p.get("calor") or [])
-    info = {"tipo": tipo, "puesto": "enganche" if tipo == "enganche" else (dj.get("puesto") or ""), "lado": None}
+    mapa = None
     if len(calor) >= 5:
         # remates en el mapa: solo si están todos los que cuenta la estadística y los goles coinciden
         rm = p.get("remates_mapa") or []
         tiros = p.get("remates")
         completos = isinstance(tiros, list) and (st.get("total_shots") is None or len(tiros) == st.get("total_shots")) \
             and (st.get("goals") is None or sum(1 for r in rm if r["tipo"] == "gol") == st.get("goals"))
+        lado, zf, pct, rival = zonas(calor, rm if completos else [])
+        mapa = (rm, completos, lado, zf, pct, rival)
+    # el puesto se confirma con el mapa de calor: si deja muy claro que jugó en otro lugar de la misma línea, va ese
+    dj = dict(dj)
+    cambio = None
+    # con pocos minutos el mapa no alcanza para cambiar el puesto
+    if mapa and (p.get("minutos") or 90) >= 30:
+        pct = mapa[4]
+        nuevo = puesto_por_mapa(dj.get("puesto"), pct, umbral_mapa(dj), p.get("formacion"))
+        if nuevo != dj.get("puesto"):
+            cambio = (f"Puesto según el mapa de calor: {nuevo} (izq {pct['izquierda']}% · centro {pct['centro']}% · der {pct['derecha']}%), "
+                      f"no {dj.get('puesto')}" + (f" (entró por {dj['heredado']})" if dj.get("heredado") else " (su puesto habitual)" if dj.get("habitual") else ""))
+            dj.update({"puesto": nuevo, "por_afuera": nuevo.startswith("volante por"), "enganche": False, "habitual": False})
+    tipo = tipo_perfil(dj, dj["posicion_id"] if "posicion_id" in dj else p.get("posicion_id"))
+    pf, ya = filas_perfil(tipo, st) if tipo else ([], set())
+    esp, mas = esperados(st, ya | ({"area"} if tipo == "delantero" else set()))
+    ab = {"su_partido": su_partido(st, filas_base), "esperados": esp, "mas": mas,
+          "perfil": {"titulo": PERFILES[tipo], "filas": pf} if pf else None}
+    info = {"tipo": tipo, "puesto": "enganche" if tipo == "enganche" else (dj.get("puesto") or ""), "lado": None,
+            "habitual": bool(dj.get("habitual")), "cambio": cambio}
+    if mapa:
+        rm, completos, lado, zf, pct, rival = mapa
         os.makedirs(os.path.dirname(os.path.join(salida, mapa_rel)), exist_ok=True)
         dibujar_horizontal(calor, os.path.join(salida, mapa_rel), None, remates=rm if completos else None)
-        lado, zf, pct, rival = zonas(calor, rm if completos else [])
         ab.update({"heat_img": mapa_rel, "lados": pct, "campo_rival": rival, "zona": {"titulo": f"SU ZONA: {LADOS[lado]}", "filas": zf}})
         info.update({"lado": lado, "pct": pct, "rival": rival, "remates_marcados": bool(rm) and completos})
     return {"abajo": ab, "info": info, "st": st}
@@ -244,24 +287,74 @@ ROLES_352 = {
 CIERRE_352 = "Tres atrás, dos carrileros, dos internos, un 10 suelto y dos puntas. ¿Lo jugarías así? 👇"
 
 
+# En qué lugar del 3-5-2 cae cada puesto del partido, y de qué lado
+ROL_DEL_PUESTO = {"defensor central": "zaguero", "lateral derecho": "carrilero", "lateral izquierdo": "carrilero",
+                  "volante por derecha": "carrilero", "volante por izquierda": "carrilero",
+                  "mediocentro": "interno", "enganche": "enganche", "delantero": "delantero"}
+LADO_PUESTO = {"lateral derecho": "derecha", "volante por derecha": "derecha", "lateral izquierdo": "izquierda", "volante por izquierda": "izquierda"}
+LADO_TXT = {"izquierda": " por izquierda", "derecha": " por derecha"}
+PIE = {"derecho": ("derecha", "diestro"), "izquierdo": ("izquierda", "zurdo")}
+EN_EL_352 = {"zaguero": "zaguero{lado} de la línea de tres", "carrilero": "carrilero{lado}", "interno": "uno de los dos internos",
+             "enganche": "el enganche", "delantero": "uno de los dos de punta"}
+
+
+def rol_en_352(j, info):
+    """Dónde lo ponemos en el 3-5-2 por cómo jugó ESTE partido (puesto confirmado con el mapa de calor), y lo que hay
+    que explicar: si es a pierna cambiada, si se podría adaptar a otro lugar y cuál es su lugar en el 3-5-2 de la
+    cuenta (rol_352 y zona de jugadores.json) cuando no coincide. Devuelve (rol, lado, a pierna cambiada, notas)."""
+    cuenta = j.get("rol_352")
+    zona_c = j.get("zona") if j.get("zona") in ("izquierda", "derecha") else None
+    puesto = info.get("puesto")
+    # el puesto habitual de un suplente (no se sabe dónde entró) no dice nada de este partido
+    del_partido = ROL_DEL_PUESTO.get(puesto) if puesto and not info.get("habitual") else None
+    rol = del_partido or cuenta
+    if cuenta == "zaguero" and del_partido == "carrilero":
+        rol = "zaguero"  # un central que jugó de lateral: en la línea de tres es el zaguero de ese costado
+    pct = info.get("pct") or {}
+    lado_p = LADO_PUESTO.get(puesto) if del_partido else None
+    if not lado_p and info.get("lado") in LADO_TXT and pct.get(info["lado"], 0) >= 55:
+        lado_p = info["lado"]
+    # si no se sabe de qué costado jugó: el de la cuenta y, si no tiene, el lado donde más jugó
+    lado = (lado_p or zona_c or (info.get("lado") if info.get("lado") in LADO_TXT else None)) if rol in ("carrilero", "zaguero") else None
+    pie = PIE.get(str(j.get("pie") or "").strip().lower())
+    cambiada = bool(rol == "carrilero" and lado and pie and pie[0] != lado)
+    notas = []
+    # un delantero de oficio que jugó por la banda y vivió en campo rival: también puede ser segunda punta
+    if rol == "carrilero" and (j.get("posicion") == "delantero" or cuenta == "delantero") and info.get("rival", 0) >= 70:
+        notas.append("Por cómo pisa el campo rival, también se podría adaptar de segunda punta, atrás de un 9 más centrado.")
+    lado_c = zona_c if cuenta in ("carrilero", "zaguero") else None
+    # (un zaguero de la cuenta que jugó de un costado sigue siendo zaguero: no hace falta aclararlo)
+    # (si en la cuenta no tiene costado, el mismo rol de cualquier lado tampoco)
+    if cuenta in EN_EL_352 and rol != cuenta or (rol == cuenta == "carrilero" and lado_c and lado != lado_c):
+        natural = ", su perfil natural" if cuenta == "carrilero" and pie and lado_c == pie[0] else ""
+        notas.append(f"En la Uruguay de la cuenta es {EN_EL_352[cuenta].format(lado=LADO_TXT.get(lado_c, ''))}{natural}.")
+    return rol, lado, cambiada, (pie[1] if pie else ""), notas
+
+
 def texto_352(j, armado):
     """Cuerpo del posteo (va después del encabezado con el partido, los minutos y la nota): qué hizo y cómo encajaría
-    en una Uruguay 3-5-2 con enganche. Devuelve una lista de líneas."""
+    en una Uruguay 3-5-2 con enganche, según dónde jugó este partido. Devuelve una lista de líneas."""
     st, info = armado["st"], armado["info"]
     hs = hechos(st, info)
-    claves, plantilla = ROLES_352.get(j.get("rol_352"), ([], ""))
+    rol_c, lado_c, cambiada, perfil_pie, notas = rol_en_352(j, info)
+    claves, plantilla = ROLES_352.get(rol_c, ([], ""))
     # si el rol usa de qué lado jugó (carrilero), eso va en el párrafo del 3-5-2 y no se repite arriba
     primeras = [k for k in ("lado", "goals", "pases", "duelos", "recoveries", "passes_into_final_third", "chances_created")
                 if not (k == "lado" and "lado" in claves)]
     partido = lista([hs.get(k) for k in primeras if hs.get(k)][:4])
-    # el lado es el de su puesto en el 3-5-2 de la cuenta (campo "zona" de jugadores.json), no por dónde jugó ese partido;
-    # si su zona no es un costado, se usa el lado por el que jugó
-    zona = j.get("zona") if j.get("zona") in ("izquierda", "derecha") else info.get("lado")
-    lado = {"izquierda": " por izquierda", "derecha": " por derecha"}.get(zona, "")
-    if info.get("lado") and info["lado"] != zona:
-        # jugó del otro lado: "73% de sus acciones por la izquierda" no sirve para mostrarlo de carrilero por derecha
+    if info.get("lado") != lado_c:
+        # "73% de sus acciones por la izquierda" solo sirve si lo ponemos de ese lado
         claves = [k for k in claves if k != "lado"]
+    lado = LADO_TXT.get(lado_c, "") + (f", a pierna cambiada (es {perfil_pie})" if cambiada else "")
     rol = plantilla.format(lado=lado, hechos=lista([hs[k] for k in claves if hs.get(k)][:3])) if plantilla else ""
+    if (not rol or ": ." in rol) and rol_c != j.get("rol_352") and j.get("rol_352") in ROLES_352:
+        # en el lugar donde jugó no hizo nada que se pueda contar (ej.: 20' de punta sin remates): va el de la cuenta
+        claves, plantilla = ROLES_352[j["rol_352"]]
+        zona_c = j.get("zona") if j.get("zona") in LADO_TXT else ""
+        rol = plantilla.format(lado=LADO_TXT.get(zona_c, ""), hechos=lista([hs[k] for k in claves if hs.get(k) and k != "lado"][:3]))
+        notas = []
+    if rol and notas:
+        rol += " " + " ".join(notas)
     # sin puesto conocido (por ejemplo, un suplente en el respaldo) no se dice "de titular": va lo que hizo y nada más
     puesto = info.get("puesto")
     if puesto:

@@ -16,7 +16,7 @@ import fuentes
 
 ROLES = {"arquero": "COMO ARQUERO", "lateral derecho": "COMO LATERAL DERECHO", "lateral izquierdo": "COMO LATERAL IZQUIERDO",
          "defensor central": "COMO DEFENSOR CENTRAL", "mediocentro": "COMO MEDIOCENTRO", "volante por derecha": "COMO VOLANTE POR DERECHA",
-         "volante por izquierda": "COMO VOLANTE POR IZQUIERDA", "delantero": "COMO DELANTERO"}
+         "volante por izquierda": "COMO VOLANTE POR IZQUIERDA", "enganche": "COMO ENGANCHE", "delantero": "COMO DELANTERO"}
 
 
 def sin_tildes(t):
