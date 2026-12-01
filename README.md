@@ -7,53 +7,53 @@ Cuando hay infografías nuevas (o un error), se abre un aviso en [Issues](../../
 Si a las 23:30 la revisión del día no llegó, GitHub también abre un aviso.
 Cerrá el aviso cuando la publiques o la descartes.
 
-**Última revisión:** 2026-11-30 18:28-03:00 (hora de Uruguay) · fechas 2026-11-29, 2026-11-30
+**Última revisión:** 2026-12-01 18:28-03:00 (hora de Uruguay) · fechas 2026-11-30, 2026-12-01
 
-- Valverde: sin partido hoy ni ayer
-- Bernal: sin partido hoy ni ayer
-- Mouriño: ya procesado · Celta Vigo 1-2 Villarreal
-- M. Araújo: ya procesado · FC Porto 2-0 Sporting CP
-- Á. Rodríguez: ya procesado · Fulham 1-2 AFC Bournemouth
-- González: sin partido hoy ni ayer
-- Cáceres: ya procesado · Celta Vigo 1-2 Villarreal
-- Petit: ya procesado · Cádiz 1-3 Córdoba
-- Bentancur: ya procesado · Sunderland 0-2 Tottenham Hotspur
-- Satriano: sin partido hoy ni ayer
-- Boselli: sin partido hoy ni ayer
-- J. Rodríguez: sin partido hoy ni ayer
-- Zalazar: ya procesado · FC Porto 2-0 Sporting CP
-- **Merentiel** jugó 61' (titular, nota 7.0, de delantero) en Boca Juniors 1-0 Gimnasia LP · Liga Profesional
-- Giménez: ya procesado · Deportivo A Coruña 1-5 Barcelona
-- Amaro: ya procesado · St.Truiden 3-3 Genk
-- R. Araújo: ya procesado · Everton 1-1 Liverpool
-- J. M. Sanabria: sin partido hoy ni ayer
-- Ugarte: sin partido hoy ni ayer
-- Canobbio: sin partido hoy ni ayer
-- Darwin: sin partido hoy ni ayer
-- F. Díaz: sin partido hoy ni ayer
-- **Torreira** jugó 68' (titular, nota 7.1, de mediocentro) en Beşiktaş 1-1 Galatasaray · Süper Lig
-- **Brizuela** jugó 90' (titular, nota 6.7, de mediocentro) en Croacia Sub-17 8-7 Uruguay Sub-17 (6-5 en penales) · Mundial Sub-17
-- **Barreiro** jugó 90' (titular, nota 7.7, de mediocentro) en Croacia Sub-17 8-7 Uruguay Sub-17 (6-5 en penales) · Mundial Sub-17
-- Piquerez: sin partido hoy ni ayer
-- Matturro: sin partido hoy ni ayer
-- Olivera: ya procesado · Sassuolo 0-0 Napoli
-- Varela: no jugó en Coritiba 2-2 Flamengo (no entró)
-- Nández: sin partido hoy ni ayer
-- Bueno: ya procesado · CF América 0-2 Monterrey
-- Pereira: sin partido hoy ni ayer
-- Marichal: ya procesado · Krylya Sovetov Samara 0-0 Dynamo Moscow
-- Barboza: sin partido hoy ni ayer
-- Olaza: ya procesado · FC Rostov 1-1 FC Krasnodar
-- Fonseca: ya procesado · Coritiba 2-2 Flamengo
-- E. Martínez: sin partido hoy ni ayer
-- De la Cruz: no jugó en Coritiba 2-2 Flamengo (no entró)
-- Arrascaeta: ya procesado · Coritiba 2-2 Flamengo
-- Pellistri: sin partido hoy ni ayer
-- Rossi: sin partido hoy ni ayer
-- B. Rodríguez: ya procesado · CF América 0-2 Monterrey
-- Damiani: sin partido hoy ni ayer
-- Aguirre: sin partido hoy ni ayer
-- Viñas: sin partido hoy ni ayer
+- Valverde: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Bernal: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Mouriño: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- M. Araújo: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Á. Rodríguez: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- González: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Cáceres: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Petit: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Bentancur: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Satriano: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Boselli: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- J. Rodríguez: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Zalazar: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Merentiel: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Giménez: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Amaro: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- R. Araújo: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- J. M. Sanabria: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Ugarte: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Canobbio: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Darwin: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- F. Díaz: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Torreira: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Brizuela: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Barreiro: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Piquerez: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Matturro: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Olivera: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Varela: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Nández: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Bueno: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Pereira: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Marichal: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Barboza: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Olaza: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Fonseca: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- E. Martínez: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- De la Cruz: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Arrascaeta: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Pellistri: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Rossi: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- B. Rodríguez: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Damiani: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Aguirre: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Viñas: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
 
 ## Últimas infografías (217 en total, en [`salida/png/`](salida/png); datos en [`salida/json/`](salida/json) y textos del posteo en [`salida/txt/`](salida/txt), cada uno por jugador y por partido)
 
