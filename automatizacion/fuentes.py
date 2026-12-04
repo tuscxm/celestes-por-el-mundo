@@ -181,6 +181,63 @@ _AF_SIN_PLAN = None  # si el plan no cubre la temporada, no se gastan más pedid
 
 # ----------------------------------------------------------------- FotMob
 FM = "https://www.fotmob.com/api/data"
+FM_WEB = "https://www.fotmob.com"
+_FM_JUGADOR = {}
+
+
+def _fm_pagina(url):
+    """Los datos de una página pública de FotMob (el __NEXT_DATA__ que recibe cualquier navegador)."""
+    cuerpo, _ = http(url, {"Accept": "text/html,application/xhtml+xml"}, crudo=True)
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', cuerpo, re.S)
+    if not m:
+        raise ValueError("la página de FotMob no trae datos")
+    return (json.loads(m.group(1)).get("props") or {}).get("pageProps") or {}
+
+
+def _fm_jugador(pid):
+    if pid not in _FM_JUGADOR:
+        _FM_JUGADOR[pid] = _fm_pagina(f"{FM_WEB}/players/{pid}").get("data") or {}
+    return _FM_JUGADOR[pid]
+
+
+def fm(path):
+    """Pedido a FotMob. Desde el 1/12/2026 la API de datos (/api/data) responde 401 si el pedido no trae la firma que
+    arma su sitio en el navegador ("x-mas-rejected"). Esa firma no se imita: cuando la API da 401, los mismos datos se
+    leen de la página pública (jugador, partido, equipo). La temporada de las copas solo sale por la API."""
+    try:
+        return http(f"{FM}/{path}")
+    except urllib.error.HTTPError as e:
+        if e.code != 401:
+            raise
+    q = {k: v[0] for k, v in urllib.parse.parse_qs(urllib.parse.urlparse(path).query).items()}
+    if path.startswith("playerData"):
+        return _fm_jugador(q["id"])
+    if path.startswith("matchDetails"):
+        return _fm_pagina(f"{FM_WEB}/match/{q['matchId']}")
+    if path.startswith("teams"):
+        return (_fm_pagina(f"{FM_WEB}/teams/{q['id']}").get("fallback") or {}).get(f"team-{q['id']}") or {}
+    if path.startswith("playerStats"):
+        # la página del jugador trae solo los números de su primer torneo de la temporada más nueva (su liga)
+        d = _fm_jugador(q["playerId"])
+        primero = ((((d.get("statSeasons") or [{}])[0] or {}).get("tournaments") or [{}])[0] or {}).get("entryId")
+        if q.get("seasonId") == primero and d.get("firstSeasonStats"):
+            return d["firstSeasonStats"]
+        raise ValueError("FotMob: los números de ese torneo solo salen por la API (401)")
+    raise ValueError(f"FotMob: la API dio 401 y {path.split('?')[0]} no tiene página pública")
+
+
+def fm_calor(url_rel):
+    """Mapa de calor del partido. Si la API da 401, se pide directo al archivo público que ella misma indica
+    (pub.fotmob.com); si la red no lo deja, el partido sale sin mapa de calor y queda en los avisos."""
+    try:
+        return http(FM_WEB + url_rel)
+    except urllib.error.HTTPError as e:
+        if e.code != 401:
+            raise
+    pub = urllib.parse.parse_qs(urllib.parse.urlparse(url_rel).query).get("heatmapUrl", [""])[0]
+    if not pub:
+        raise ValueError("FotMob: mapa de calor sin dirección pública")
+    return http(pub)
 
 
 def _tipo_remate(t):
@@ -197,7 +254,7 @@ def fotmob(j, fechas):
     pid = j.get("fotmob_id")
     if not pid:
         return [], "sin fotmob_id en jugadores.json"
-    pd = http(f"{FM}/playerData?id={pid}")
+    pd = fm(f"playerData?id={pid}")
     # puesto principal del jugador según FotMob (centerback, rightback, striker...): para los suplentes
     principal = (((pd.get("positionDescription") or {}).get("primaryPosition") or {}).get("key"))
     opta = str(j.get("fotmob_opta") or "")
@@ -221,7 +278,7 @@ def fotmob(j, fechas):
     ya = {mm.get("id") for mm in candidatos}
     for tid in j.get("fotmob_equipos") or []:
         try:
-            fx = ((((http(f"{FM}/teams?id={tid}") or {}).get("fixtures") or {}).get("allFixtures") or {}).get("fixtures")) or []
+            fx = ((((fm(f"teams?id={tid}") or {}).get("fixtures") or {}).get("allFixtures") or {}).get("fixtures")) or []
         except Exception:
             continue
         for fi in fx:
@@ -253,7 +310,7 @@ def fotmob(j, fechas):
              "nota": fnum((m.get("ratingProps") or {}).get("rating")), "goles": m.get("goals"), "asistencias": m.get("assists"),
              "amarillas": m.get("yellowCards"), "rojas": m.get("redCards"), "notas_once": {}, "stats": {}}
         try:
-            md = http(f"{FM}/matchDetails?matchId={m['id']}")
+            md = fm(f"matchDetails?matchId={m['id']}")
             c = md.get("content") or {}
             hdr = md.get("header") or {}
             r["terminado"] = bool((hdr.get("status") or {}).get("finished"))
@@ -328,7 +385,7 @@ def fotmob(j, fechas):
             r["calor"] = None
             if c.get("heatmapUrl") and ps.get("optaId"):
                 try:
-                    hm = http("https://www.fotmob.com" + c["heatmapUrl"])
+                    hm = fm_calor(c["heatmapUrl"])
                     circ = ((hm.get("players") or {}).get(f"p{ps['optaId']}") or "")
                     pts = re.findall(r'cx="([\d.]+)" cy="([\d.]+)"', circ)
                     r["calor"] = [{"x": round(float(a) / 105 * 100, 2), "y": round(100 - float(b) / 68 * 100, 2)} for a, b in pts]
@@ -406,7 +463,7 @@ def _stats_torneo(pid, entry):
     if entry in (None, ""):
         return None
     try:
-        x = http(f"{FM}/playerStats?playerId={pid}&seasonId={entry}&isFirstSeason=false")
+        x = fm(f"playerStats?playerId={pid}&seasonId={entry}&isFirstSeason=false")
     except Exception:
         return None
     if not isinstance(x, dict):
