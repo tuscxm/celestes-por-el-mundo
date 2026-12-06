@@ -1,0 +1,433 @@
+[
+ {
+  "archivo": "Marichal_SpartakMoscow-DynamoMoscow_2026-12-06",
+  "nombre": "NICOLÁS MARICHAL",
+  "apellido": "Marichal",
+  "dorsal": "2",
+  "local": "Spartak Moscow",
+  "visita": "Dynamo Moscow",
+  "goles_local": 1,
+  "goles_visita": 3,
+  "escudo_local": "/home/user/celestes-por-el-mundo/automatizacion/escudos/fotmob_8643.png",
+  "escudo_visita": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_marichal.png",
+  "escudo_club": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_marichal.png",
+  "meta": "LIGA PREMIER DE RUSIA · JORNADA 17 · 6 DICIEMBRE 2026",
+  "condicion": "TITULAR",
+  "minutos": "90’",
+  "nota": "7.2",
+  "estrellas": 3,
+  "tema": {
+   "c1": "#1f5fbf",
+   "c2": "#06163f",
+   "acento": "#f3f6f3"
+  },
+  "sustitucion": null,
+  "formacion": "4-2-3-1",
+  "once": [
+   [
+    {
+     "dorsal": "99",
+     "nombre": "Lunev",
+     "cara": null,
+     "estrellas": 2,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "8",
+     "nombre": "Rubens",
+     "cara": null,
+     "estrellas": 5,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "6",
+     "nombre": "Fernández",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": 1
+    },
+    {
+     "dorsal": "55",
+     "nombre": "Osipenko",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "2",
+     "nombre": "Marichal",
+     "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/marichal.png",
+     "estrellas": 4,
+     "yo": true,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "10",
+     "nombre": "Bitello",
+     "cara": null,
+     "estrellas": 5,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "15",
+     "nombre": "Glebov",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "11",
+     "nombre": "Arthur",
+     "cara": null,
+     "estrellas": 2,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "21",
+     "nombre": "Miranchuk",
+     "cara": null,
+     "estrellas": 2,
+     "yo": false,
+     "roja": "63’",
+     "amarillas": 1
+    },
+    {
+     "dorsal": "91",
+     "nombre": "Gladyshev",
+     "cara": null,
+     "estrellas": 5,
+     "yo": false,
+     "roja": null,
+     "amarillas": 1
+    }
+   ],
+   [
+    {
+     "dorsal": "70",
+     "nombre": "Tyukavin",
+     "cara": null,
+     "estrellas": 5,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ]
+  ],
+  "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/marichal.png",
+  "foto": null,
+  "generales": [
+   [
+    "Goles",
+    "0",
+    false
+   ],
+   [
+    "Asistencias",
+    "0",
+    false
+   ],
+   [
+    "Toques",
+    "56",
+    false
+   ],
+   [
+    "Duelos ganados",
+    "8/12",
+    false
+   ],
+   [
+    "Duelos aéreos ganados",
+    "5/7",
+    false
+   ],
+   [
+    "Faltas cometidas",
+    "1",
+    false
+   ],
+   [
+    "Tarjetas",
+    "0[A] · 0[R]",
+    false
+   ]
+  ],
+  "pos_titulo": "COMO LATERAL DERECHO",
+  "posicion": [
+   [
+    "Pases precisos",
+    "28/38",
+    false
+   ],
+   [
+    "Precisión de pase",
+    "74%",
+    false
+   ],
+   [
+    "Pases clave",
+    "0",
+    false
+   ],
+   [
+    "Pases largos precisos",
+    "1/6",
+    false
+   ],
+   [
+    "Recuperaciones",
+    "2",
+    false
+   ],
+   [
+    "Intercepciones",
+    "1",
+    false
+   ],
+   [
+    "Entradas",
+    "0",
+    false
+   ],
+   [
+    "Despejes",
+    "3",
+    false
+   ],
+   [
+    "Tarjetas",
+    "0[A] · 0[R]",
+    false
+   ]
+  ],
+  "extra": {
+   "titulo": "TEMPORADA",
+   "sub": "26/27",
+   "filas": [
+    [
+     "LIGA PREMIER DE RUSIA",
+     " ",
+     false
+    ],
+    [
+     "PJ (tit.) · Min.",
+     "8 (5) · 471",
+     false
+    ],
+    [
+     "Nota media",
+     "7.03",
+     false
+    ],
+    [
+     "Goles · Asist.",
+     "0 · 0",
+     false
+    ],
+    [
+     "Tarjetas",
+     "2[A] · 0[R]",
+     false
+    ]
+   ]
+  },
+  "heat_img": null,
+  "heat_horizontal": true,
+  "zona": null,
+  "perfil": [
+   [
+    "DORSAL",
+    "2"
+   ],
+   [
+    "EDAD",
+    "25 años"
+   ],
+   [
+    "ALTURA",
+    "1,86 m"
+   ],
+   [
+    "PIE",
+    "Derecho"
+   ],
+   [
+    "POSICIÓN",
+    "Lateral Derecho"
+   ]
+  ],
+  "roja": null,
+  "abajo": {
+   "su_partido": [
+    [
+     "Goles",
+     "0",
+     false
+    ],
+    [
+     "Asistencias",
+     "0",
+     false
+    ],
+    [
+     "Toques",
+     "56",
+     false
+    ],
+    [
+     "Pases precisos",
+     "28/38 (74%)",
+     false
+    ],
+    [
+     "Duelos ganados",
+     "8/12 (67%)",
+     false
+    ],
+    [
+     "Duelos aéreos ganados",
+     "5/7 (71%)",
+     false
+    ],
+    [
+     "Regates",
+     "1/2 (50%)",
+     false
+    ],
+    [
+     "Recuperaciones",
+     "2",
+     false
+    ],
+    [
+     "Intercepciones",
+     "1",
+     false
+    ],
+    [
+     "Entradas",
+     "0",
+     false
+    ],
+    [
+     "Despejes",
+     "3",
+     false
+    ],
+    [
+     "Faltas cometidas",
+     "1",
+     false
+    ],
+    [
+     "Faltas recibidas",
+     "2",
+     false
+    ],
+    [
+     "Pérdidas de balón",
+     "0",
+     false
+    ],
+    [
+     "Tarjetas",
+     "0[A] · 0[R]",
+     false
+    ]
+   ],
+   "esperados": [
+    [
+     "ESPERADOS",
+     " "
+    ],
+    [
+     "Asistencias esperadas (xA)",
+     "0,06",
+     false
+    ],
+    [
+     "xG + xA",
+     "0,06",
+     false
+    ]
+   ],
+   "mas": [
+    [
+     "MÁS DEL PARTIDO",
+     " "
+    ],
+    [
+     "Ocasiones creadas",
+     "0",
+     false
+    ],
+    [
+     "Toques en el área rival",
+     "1",
+     false
+    ],
+    [
+     "Remates que tapó",
+     "1",
+     false
+    ],
+    [
+     "Pases largos precisos",
+     "1/6 (17%)",
+     false
+    ],
+    [
+     "Duelos en el piso",
+     "3/5 (60%)",
+     false
+    ]
+   ],
+   "perfil": {
+    "titulo": "PERFIL DE LATERAL",
+    "filas": [
+     [
+      "Duelos ganados",
+      "8/12 (67%)",
+      true
+     ],
+     [
+      "Recuperaciones",
+      "2",
+      false
+     ],
+     [
+      "Pases al último tercio",
+      "12",
+      true
+     ],
+     [
+      "Lo regatearon",
+      "0",
+      false
+     ]
+    ]
+   }
+  }
+ }
+]

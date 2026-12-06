@@ -1,0 +1,423 @@
+[
+ {
+  "archivo": "Barboza_Grêmio-Palmeiras_2026-12-06",
+  "nombre": "ALEXANDER BARBOZA",
+  "apellido": "Barboza",
+  "dorsal": "2",
+  "local": "Grêmio",
+  "visita": "Palmeiras",
+  "goles_local": 1,
+  "goles_visita": 2,
+  "escudo_local": "/home/user/celestes-por-el-mundo/automatizacion/escudos/fotmob_9769.png",
+  "escudo_visita": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_barboza.png",
+  "escudo_club": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_barboza.png",
+  "meta": "COPA DO BRASIL · FINAL · 6 DICIEMBRE 2026",
+  "condicion": "TITULAR",
+  "minutos": "90’",
+  "nota": "7.2",
+  "estrellas": 3,
+  "tema": {
+   "c1": "#0b7a45",
+   "c2": "#032414",
+   "acento": "#f3f6f3"
+  },
+  "sustitucion": null,
+  "formacion": "3-4-2-1",
+  "once": [
+   [
+    {
+     "dorsal": "1",
+     "nombre": "Miguel",
+     "cara": null,
+     "estrellas": 3,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "2",
+     "nombre": "Barboza",
+     "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/barboza.png",
+     "estrellas": 3,
+     "yo": true,
+     "roja": null,
+     "amarillas": 1
+    },
+    {
+     "dorsal": "15",
+     "nombre": "Gómez",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": 1
+    },
+    {
+     "dorsal": "26",
+     "nombre": "Murilo",
+     "cara": null,
+     "estrellas": 3,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "56",
+     "nombre": "Arthur",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": 1
+    },
+    {
+     "dorsal": "30",
+     "nombre": "Evangelista",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "17",
+     "nombre": "Freitas",
+     "cara": null,
+     "estrellas": 3,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "4",
+     "nombre": "Giay",
+     "cara": null,
+     "estrellas": 3,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "11",
+     "nombre": "Arias",
+     "cara": null,
+     "estrellas": 5,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "42",
+     "nombre": "López",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "19",
+     "nombre": "Sosa",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": 1
+    }
+   ]
+  ],
+  "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/barboza.png",
+  "foto": null,
+  "generales": [
+   [
+    "Goles",
+    "0",
+    false
+   ],
+   [
+    "Asistencias",
+    "0",
+    false
+   ],
+   [
+    "Toques",
+    "38",
+    false
+   ],
+   [
+    "Duelos ganados",
+    "3/6",
+    false
+   ],
+   [
+    "Duelos aéreos ganados",
+    "1/2",
+    false
+   ],
+   [
+    "Faltas cometidas",
+    "2",
+    false
+   ],
+   [
+    "Tarjetas",
+    "1[A] · 0[R]",
+    false
+   ]
+  ],
+  "pos_titulo": "COMO DEFENSOR CENTRAL",
+  "posicion": [
+   [
+    "Pases precisos",
+    "19/24",
+    false
+   ],
+   [
+    "Precisión de pase",
+    "79%",
+    false
+   ],
+   [
+    "Pases clave",
+    "0",
+    false
+   ],
+   [
+    "Pases largos precisos",
+    "0/3",
+    false
+   ],
+   [
+    "Recuperaciones",
+    "3",
+    false
+   ],
+   [
+    "Intercepciones",
+    "3",
+    false
+   ],
+   [
+    "Entradas",
+    "1",
+    false
+   ],
+   [
+    "Despejes",
+    "5",
+    false
+   ],
+   [
+    "Tarjetas",
+    "1[A] · 0[R]",
+    false
+   ]
+  ],
+  "extra": {
+   "titulo": "TEMPORADA",
+   "sub": "26",
+   "filas": [
+    [
+     "SÉRIE A",
+     " ",
+     false
+    ],
+    [
+     "PJ (tit.) · Min.",
+     "25 (24) · 2071",
+     false
+    ],
+    [
+     "Nota media",
+     "7.22",
+     false
+    ],
+    [
+     "Goles · Asist.",
+     "2 · 3",
+     false
+    ],
+    [
+     "Tarjetas",
+     "9[A] · 2[R]",
+     false
+    ]
+   ]
+  },
+  "heat_img": null,
+  "heat_horizontal": true,
+  "zona": null,
+  "perfil": [
+   [
+    "DORSAL",
+    "2"
+   ],
+   [
+    "EDAD",
+    "31 años"
+   ],
+   [
+    "ALTURA",
+    "1,93 m"
+   ],
+   [
+    "PIE",
+    "Izquierdo"
+   ],
+   [
+    "POSICIÓN",
+    "Defensor Central"
+   ]
+  ],
+  "roja": null,
+  "abajo": {
+   "su_partido": [
+    [
+     "Goles",
+     "0",
+     false
+    ],
+    [
+     "Asistencias",
+     "0",
+     false
+    ],
+    [
+     "Toques",
+     "38",
+     false
+    ],
+    [
+     "Pases precisos",
+     "19/24 (79%)",
+     false
+    ],
+    [
+     "Duelos ganados",
+     "3/6 (50%)",
+     false
+    ],
+    [
+     "Duelos aéreos ganados",
+     "1/2 (50%)",
+     false
+    ],
+    [
+     "Recuperaciones",
+     "3",
+     false
+    ],
+    [
+     "Intercepciones",
+     "3",
+     false
+    ],
+    [
+     "Entradas",
+     "1",
+     false
+    ],
+    [
+     "Despejes",
+     "5",
+     false
+    ],
+    [
+     "Faltas cometidas",
+     "2",
+     false
+    ],
+    [
+     "Faltas recibidas",
+     "1",
+     false
+    ],
+    [
+     "Pérdidas de balón",
+     "0",
+     false
+    ],
+    [
+     "Tarjetas",
+     "1[A] · 0[R]",
+     false
+    ]
+   ],
+   "esperados": [],
+   "mas": [
+    [
+     "MÁS DEL PARTIDO",
+     " "
+    ],
+    [
+     "Ocasiones creadas",
+     "0",
+     false
+    ],
+    [
+     "Pases al último tercio",
+     "3",
+     false
+    ],
+    [
+     "Toques en el área rival",
+     "0",
+     false
+    ],
+    [
+     "Lo regatearon",
+     "0",
+     false
+    ],
+    [
+     "Remates que tapó",
+     "1",
+     false
+    ],
+    [
+     "Duelos en el piso",
+     "2/4 (50%)",
+     false
+    ]
+   ],
+   "perfil": {
+    "titulo": "PERFIL DE DEFENSOR CENTRAL",
+    "filas": [
+     [
+      "Duelos aéreos ganados",
+      "1/2 (50%)",
+      false
+     ],
+     [
+      "Duelos ganados",
+      "3/6 (50%)",
+      false
+     ],
+     [
+      "Despejes",
+      "5",
+      true
+     ],
+     [
+      "Intercepciones",
+      "3",
+      true
+     ],
+     [
+      "Pases largos precisos",
+      "0/3 (0%)",
+      false
+     ]
+    ]
+   }
+  }
+ }
+]

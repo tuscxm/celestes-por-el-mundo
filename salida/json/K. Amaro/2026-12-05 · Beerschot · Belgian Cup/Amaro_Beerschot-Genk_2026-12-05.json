@@ -1,0 +1,223 @@
+[
+ {
+  "archivo": "Amaro_Beerschot-Genk_2026-12-05",
+  "nombre": "KEVIN AMARO",
+  "apellido": "Amaro",
+  "dorsal": "20",
+  "local": "Beerschot",
+  "visita": "Genk",
+  "goles_local": 0,
+  "goles_visita": 4,
+  "escudo_local": "/home/user/celestes-por-el-mundo/automatizacion/escudos/fotmob_583877.png",
+  "escudo_visita": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_amaro.png",
+  "escudo_club": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_amaro.png",
+  "meta": "BELGIAN CUP · 1/8 · 5 DICIEMBRE 2026",
+  "condicion": "TITULAR",
+  "minutos": "63’",
+  "nota": null,
+  "estrellas": 0,
+  "tema": {
+   "c1": "#1f3fd1",
+   "c2": "#070f3d",
+   "acento": "#f2c14e"
+  },
+  "sustitucion": null,
+  "formacion": "3-4-2-1",
+  "once": [
+   [
+    {
+     "dorsal": "1",
+     "nombre": "Leysen",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "44",
+     "nombre": "Kongolo",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "5",
+     "nombre": "Ravych",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "6",
+     "nombre": "Smets",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "32",
+     "nombre": "Adedeji-Sternberg",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "8",
+     "nombre": "Heynen",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "4",
+     "nombre": "Tahirović",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "20",
+     "nombre": "Amaro",
+     "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/amaro.png",
+     "estrellas": 0,
+     "yo": true,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "38",
+     "nombre": "Heymans",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "10",
+     "nombre": "Ito",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "17",
+     "nombre": "Durosinmi",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ]
+  ],
+  "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/amaro.png",
+  "foto": null,
+  "generales": [
+   [
+    "Goles",
+    "0",
+    false
+   ],
+   [
+    "Asistencias",
+    "0",
+    false
+   ],
+   [
+    "Tarjetas",
+    "0[A] · 0[R]",
+    false
+   ]
+  ],
+  "pos_titulo": "COMO VOLANTE POR DERECHA",
+  "posicion": [
+   [
+    "Tarjetas",
+    "0[A] · 0[R]",
+    false
+   ]
+  ],
+  "extra": {
+   "titulo": "TEMPORADA",
+   "sub": "26/27",
+   "filas": [
+    [
+     "PRO LEAGUE DE BÉLGICA",
+     " ",
+     false
+    ],
+    [
+     "PJ (tit.) · Min.",
+     "10 (9) · 769",
+     false
+    ],
+    [
+     "Nota media",
+     "7.29",
+     false
+    ],
+    [
+     "Goles · Asist.",
+     "0 · 0",
+     false
+    ],
+    [
+     "Tarjetas",
+     "1[A] · 0[R]",
+     false
+    ]
+   ]
+  },
+  "heat_img": null,
+  "heat_horizontal": true,
+  "zona": null,
+  "perfil": [
+   [
+    "DORSAL",
+    "20"
+   ],
+   [
+    "EDAD",
+    "22 años"
+   ],
+   [
+    "ALTURA",
+    "1,77 m"
+   ],
+   [
+    "PIE",
+    "Derecho"
+   ],
+   [
+    "POSICIÓN",
+    "Volante Por Derecha"
+   ]
+  ],
+  "roja": null,
+  "abajo": null
+ }
+]
