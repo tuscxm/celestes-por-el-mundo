@@ -1,0 +1,225 @@
+[
+ {
+  "archivo": "Brizuela_ClubAtleticoPenarol-LiverpoolFC_2026-12-06",
+  "nombre": "THIAGO BRIZUELA",
+  "apellido": "Brizuela",
+  "dorsal": "26",
+  "local": "Club Atletico Peñarol",
+  "visita": "Liverpool FC",
+  "goles_local": 1,
+  "goles_visita": 0,
+  "escudo_local": "/home/user/celestes-por-el-mundo/automatizacion/escudos/fotmob_8450.png",
+  "escudo_visita": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_brizuela.png",
+  "escudo_club": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_brizuela.png",
+  "meta": "PRIMERA DIVISION · FINAL · 6 DICIEMBRE 2026",
+  "condicion": "SUPLENTE",
+  "minutos": "9’",
+  "nota": null,
+  "estrellas": 0,
+  "tema": {
+   "c1": "#0b3a6b",
+   "c2": "#05121f",
+   "acento": "#f3f6f3"
+  },
+  "sustitucion": {
+   "minuto": "81’",
+   "por": "Acosta",
+   "apellido": "Brizuela",
+   "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/brizuela.png",
+   "rol": "volante por derecha"
+  },
+  "formacion": "3-4-1-2",
+  "once": [
+   [
+    {
+     "dorsal": "1",
+     "nombre": "Bernatene",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "18",
+     "nombre": "Cayetano",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": 1
+    },
+    {
+     "dorsal": "3",
+     "nombre": "Strasorier",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "23",
+     "nombre": "Castillo",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": 1
+    }
+   ],
+   [
+    {
+     "dorsal": "34",
+     "nombre": "Lewis",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "5",
+     "nombre": "Garayalde",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "24",
+     "nombre": "Haller",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "16",
+     "nombre": "Acosta",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null,
+     "sale": true
+    }
+   ],
+   [
+    {
+     "dorsal": "10",
+     "nombre": "Degregorio",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "19",
+     "nombre": "Bentancourt",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": 1
+    },
+    {
+     "dorsal": "7",
+     "nombre": "Martínez",
+     "cara": null,
+     "estrellas": 0,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ]
+  ],
+  "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/brizuela.png",
+  "foto": null,
+  "generales": [
+   [
+    "Goles",
+    "0",
+    false
+   ],
+   [
+    "Asistencias",
+    "0",
+    false
+   ],
+   [
+    "Tarjetas",
+    "0[A] · 0[R]",
+    false
+   ]
+  ],
+  "pos_titulo": "COMO VOLANTE POR DERECHA",
+  "posicion": [
+   [
+    "Tarjetas",
+    "0[A] · 0[R]",
+    false
+   ]
+  ],
+  "extra": {
+   "titulo": "TEMPORADA",
+   "sub": "26",
+   "filas": [
+    [
+     "LIGA AUF URUGUAYA CLAUSURA",
+     " ",
+     false
+    ],
+    [
+     "PJ (tit.) · Min.",
+     "10 (3) · 346",
+     false
+    ],
+    [
+     "Goles · Asist.",
+     "2 · 0",
+     false
+    ],
+    [
+     "Tarjetas",
+     "2[A] · 0[R]",
+     false
+    ]
+   ]
+  },
+  "heat_img": null,
+  "heat_horizontal": true,
+  "zona": null,
+  "perfil": [
+   [
+    "DORSAL",
+    "26"
+   ],
+   [
+    "EDAD",
+    "17 años"
+   ],
+   [
+    "ALTURA",
+    "1,69 m"
+   ],
+   [
+    "PIE",
+    "Derecho"
+   ],
+   [
+    "POSICIÓN",
+    "Volante Por Derecha"
+   ]
+  ],
+  "roja": null,
+  "abajo": null
+ }
+]
