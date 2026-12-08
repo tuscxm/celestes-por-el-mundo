@@ -1,0 +1,448 @@
+[
+ {
+  "archivo": "Diaz_Al-Gharafa-AlNassrFC_2026-12-08",
+  "nombre": "FABRICIO DÍAZ",
+  "apellido": "Díaz",
+  "dorsal": "29",
+  "local": "Al-Gharafa",
+  "visita": "Al Nassr FC",
+  "goles_local": 1,
+  "goles_visita": 3,
+  "escudo_local": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_fabricio_diaz.png",
+  "escudo_visita": "/home/user/celestes-por-el-mundo/automatizacion/escudos/fotmob_101918.png",
+  "escudo_club": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_fabricio_diaz.png",
+  "meta": "AFC CHAMPIONS LEAGUE ELITE · JORNADA 6 · 8 DICIEMBRE 2026",
+  "condicion": "TITULAR",
+  "minutos": "90’",
+  "nota": "6.8",
+  "estrellas": 3,
+  "tema": {
+   "c1": "#f2cf1d",
+   "c2": "#0047ab",
+   "acento": "#0b1f4d"
+  },
+  "sustitucion": null,
+  "formacion": "5-3-2",
+  "once": [
+   [
+    {
+     "dorsal": "31",
+     "nombre": "Kone",
+     "cara": null,
+     "estrellas": 1,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "27",
+     "nombre": "Holgate",
+     "cara": null,
+     "estrellas": 2,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "20",
+     "nombre": "Jang",
+     "cara": null,
+     "estrellas": 2,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "18",
+     "nombre": "Al Oui",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "23",
+     "nombre": "Fadlalla",
+     "cara": null,
+     "estrellas": 2,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "11",
+     "nombre": "Surag",
+     "cara": null,
+     "estrellas": 1,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "29",
+     "nombre": "Díaz",
+     "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/fabricio_diaz.png",
+     "estrellas": 3,
+     "yo": true,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "13",
+     "nombre": "Sassi",
+     "cara": null,
+     "estrellas": 3,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "96",
+     "nombre": "Ounas",
+     "cara": null,
+     "estrellas": 3,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "9",
+     "nombre": "Magri",
+     "cara": null,
+     "estrellas": 1,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "8",
+     "nombre": "Brahimi",
+     "cara": null,
+     "estrellas": 3,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ]
+  ],
+  "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/fabricio_diaz.png",
+  "foto": null,
+  "generales": [
+   [
+    "Goles",
+    "0",
+    false
+   ],
+   [
+    "Asistencias",
+    "0",
+    false
+   ],
+   [
+    "Toques",
+    "49",
+    false
+   ],
+   [
+    "Duelos ganados",
+    "3/6",
+    false
+   ],
+   [
+    "Duelos aéreos ganados",
+    "0/0",
+    false
+   ],
+   [
+    "Faltas cometidas",
+    "0",
+    false
+   ],
+   [
+    "Tarjetas",
+    "0[A] · 0[R]",
+    false
+   ]
+  ],
+  "pos_titulo": "COMO MEDIOCENTRO",
+  "posicion": [
+   [
+    "Pases precisos",
+    "34/35",
+    false
+   ],
+   [
+    "Precisión de pase",
+    "97%",
+    false
+   ],
+   [
+    "Pases al último tercio",
+    "6",
+    true
+   ],
+   [
+    "Remates al arco",
+    "0/2",
+    true
+   ],
+   [
+    "Remates afuera · bloq.",
+    "1 · 1",
+    false
+   ],
+   [
+    "Pases clave",
+    "2",
+    true
+   ],
+   [
+    "Ocasiones claras creadas",
+    "1",
+    true
+   ],
+   [
+    "Centros precisos",
+    "2/3",
+    false
+   ],
+   [
+    "Pases largos precisos",
+    "5/5",
+    false
+   ],
+   [
+    "Recuperaciones",
+    "3",
+    false
+   ],
+   [
+    "Intercepciones",
+    "2",
+    false
+   ],
+   [
+    "Entradas",
+    "1",
+    false
+   ],
+   [
+    "Despejes",
+    "3",
+    false
+   ],
+   [
+    "Tarjetas",
+    "0[A] · 0[R]",
+    false
+   ]
+  ],
+  "extra": {
+   "titulo": "TEMPORADA",
+   "sub": "26/27",
+   "filas": [
+    [
+     "QATAR STARS LEAGUE",
+     " ",
+     false
+    ],
+    [
+     "PJ (tit.) · Min.",
+     "12 (12) · 1080",
+     false
+    ],
+    [
+     "Nota media",
+     "7.53",
+     false
+    ],
+    [
+     "Goles · Asist.",
+     "1 · 1",
+     false
+    ],
+    [
+     "Tarjetas",
+     "3[A] · 0[R]",
+     false
+    ]
+   ]
+  },
+  "heat_img": null,
+  "heat_horizontal": true,
+  "zona": null,
+  "perfil": [
+   [
+    "DORSAL",
+    "29"
+   ],
+   [
+    "EDAD",
+    "23 años"
+   ],
+   [
+    "ALTURA",
+    "1,79 m"
+   ],
+   [
+    "PIE",
+    "Derecho"
+   ],
+   [
+    "POSICIÓN",
+    "Mediocentro"
+   ]
+  ],
+  "roja": null,
+  "abajo": {
+   "su_partido": [
+    [
+     "Goles",
+     "0",
+     false
+    ],
+    [
+     "Asistencias",
+     "0",
+     false
+    ],
+    [
+     "Toques",
+     "49",
+     false
+    ],
+    [
+     "Pases precisos",
+     "34/35 (97%)",
+     false
+    ],
+    [
+     "Duelos ganados",
+     "3/6 (50%)",
+     false
+    ],
+    [
+     "Regates",
+     "1/1 (100%)",
+     false
+    ],
+    [
+     "Recuperaciones",
+     "3",
+     false
+    ],
+    [
+     "Intercepciones",
+     "2",
+     false
+    ],
+    [
+     "Entradas",
+     "1",
+     false
+    ],
+    [
+     "Despejes",
+     "3",
+     false
+    ],
+    [
+     "Faltas cometidas",
+     "0",
+     false
+    ],
+    [
+     "Faltas recibidas",
+     "1",
+     false
+    ],
+    [
+     "Pérdidas de balón",
+     "0",
+     false
+    ],
+    [
+     "Tarjetas",
+     "0[A] · 0[R]",
+     false
+    ]
+   ],
+   "esperados": [],
+   "mas": [
+    [
+     "MÁS DEL PARTIDO",
+     " "
+    ],
+    [
+     "Remates arco/fuera/bloq.",
+     "0 · 1 · 1",
+     false
+    ],
+    [
+     "Ocasiones creadas",
+     "2",
+     false
+    ],
+    [
+     "Pases al último tercio",
+     "6",
+     false
+    ],
+    [
+     "Toques en el área rival",
+     "2",
+     false
+    ],
+    [
+     "Fuera de juego",
+     "1",
+     false
+    ],
+    [
+     "Lo regatearon",
+     "3",
+     false
+    ],
+    [
+     "Remates que tapó",
+     "0",
+     false
+    ]
+   ],
+   "perfil": {
+    "titulo": "PERFIL DE MEDIOCENTRO",
+    "filas": [
+     [
+      "Pases precisos",
+      "34/35 (97%)",
+      true
+     ],
+     [
+      "Pases largos precisos",
+      "5/5 (100%)",
+      true
+     ],
+     [
+      "Recuperaciones",
+      "3",
+      false
+     ],
+     [
+      "Duelos en el piso",
+      "3/6 (50%)",
+      false
+     ]
+    ]
+   }
+  }
+ }
+]
