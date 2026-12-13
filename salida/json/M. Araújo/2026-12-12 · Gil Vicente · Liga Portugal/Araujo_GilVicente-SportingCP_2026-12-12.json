@@ -1,0 +1,438 @@
+[
+ {
+  "archivo": "Araujo_GilVicente-SportingCP_2026-12-12",
+  "nombre": "MAXIMILIANO ARAÚJO",
+  "apellido": "Araújo",
+  "dorsal": "20",
+  "local": "Gil Vicente",
+  "visita": "Sporting CP",
+  "goles_local": 0,
+  "goles_visita": 4,
+  "escudo_local": "/home/user/celestes-por-el-mundo/automatizacion/escudos/fotmob_9764.png",
+  "escudo_visita": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_araujo.png",
+  "escudo_club": "/home/user/celestes-por-el-mundo/automatizacion/escudos/club_araujo.png",
+  "meta": "LIGA PORTUGAL · JORNADA 14 · 12 DICIEMBRE 2026",
+  "condicion": "TITULAR",
+  "minutos": "80’",
+  "nota": "8.1",
+  "estrellas": 5,
+  "tema": {
+   "c1": "#13a45a",
+   "c2": "#06331d",
+   "acento": "#f3f6f3"
+  },
+  "sustitucion": null,
+  "formacion": "4-2-3-1",
+  "once": [
+   [
+    {
+     "dorsal": "30",
+     "nombre": "Pereira",
+     "cara": null,
+     "estrellas": 5,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "20",
+     "nombre": "Araújo",
+     "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/araujo.png",
+     "estrellas": 5,
+     "yo": true,
+     "roja": null,
+     "amarillas": 1
+    },
+    {
+     "dorsal": "25",
+     "nombre": "Inácio",
+     "cara": null,
+     "estrellas": 5,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "73",
+     "nombre": "Felicíssimo",
+     "cara": null,
+     "estrellas": 5,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "22",
+     "nombre": "Fresneda",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "4",
+     "nombre": "Andersen",
+     "cara": null,
+     "estrellas": 4,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "5",
+     "nombre": "Altimira",
+     "cara": null,
+     "estrellas": 5,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "58",
+     "nombre": "Gonçalves",
+     "cara": null,
+     "estrellas": 3,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    },
+    {
+     "dorsal": "8",
+     "nombre": "Simões",
+     "cara": null,
+     "estrellas": 3,
+     "yo": false,
+     "roja": null,
+     "amarillas": 1
+    },
+    {
+     "dorsal": "10",
+     "nombre": "Catamo",
+     "cara": null,
+     "estrellas": 3,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ],
+   [
+    {
+     "dorsal": "97",
+     "nombre": "Suárez",
+     "cara": null,
+     "estrellas": 3,
+     "yo": false,
+     "roja": null,
+     "amarillas": null
+    }
+   ]
+  ],
+  "cara": "/home/user/celestes-por-el-mundo/automatizacion/caras/araujo.png",
+  "foto": null,
+  "generales": [
+   [
+    "Goles",
+    "0",
+    false
+   ],
+   [
+    "Asistencias",
+    "1",
+    true
+   ],
+   [
+    "Toques",
+    "59",
+    false
+   ],
+   [
+    "Duelos ganados",
+    "6/9",
+    false
+   ],
+   [
+    "Duelos aéreos ganados",
+    "4/4",
+    false
+   ],
+   [
+    "Faltas cometidas",
+    "2",
+    false
+   ],
+   [
+    "Tarjetas",
+    "1[A] · 0[R]",
+    false
+   ]
+  ],
+  "pos_titulo": "COMO LATERAL IZQUIERDO",
+  "posicion": [
+   [
+    "Pases precisos",
+    "33/40",
+    false
+   ],
+   [
+    "Precisión de pase",
+    "82%",
+    false
+   ],
+   [
+    "Pases al último tercio",
+    "5",
+    true
+   ],
+   [
+    "Pases clave",
+    "2",
+    false
+   ],
+   [
+    "Pases largos precisos",
+    "1/1",
+    false
+   ],
+   [
+    "Recuperaciones",
+    "5",
+    false
+   ],
+   [
+    "Intercepciones",
+    "0",
+    false
+   ],
+   [
+    "Entradas",
+    "1",
+    false
+   ],
+   [
+    "Despejes",
+    "1",
+    false
+   ],
+   [
+    "Tarjetas",
+    "1[A] · 0[R]",
+    false
+   ]
+  ],
+  "extra": {
+   "titulo": "TEMPORADA",
+   "sub": "26/27",
+   "filas": [
+    [
+     "LIGA PORTUGAL",
+     " ",
+     false
+    ],
+    [
+     "PJ (tit.) · Min.",
+     "13 (12) · 1088",
+     false
+    ],
+    [
+     "Nota media",
+     "7.64",
+     false
+    ],
+    [
+     "Goles · Asist.",
+     "2 · 3",
+     false
+    ],
+    [
+     "Tarjetas",
+     "5[A] · 0[R]",
+     false
+    ]
+   ]
+  },
+  "heat_img": null,
+  "heat_horizontal": true,
+  "zona": null,
+  "perfil": [
+   [
+    "DORSAL",
+    "20"
+   ],
+   [
+    "EDAD",
+    "26 años"
+   ],
+   [
+    "ALTURA",
+    "1,76 m"
+   ],
+   [
+    "PIE",
+    "Izquierdo"
+   ],
+   [
+    "POSICIÓN",
+    "Lateral Izquierdo"
+   ]
+  ],
+  "roja": null,
+  "abajo": {
+   "su_partido": [
+    [
+     "Goles",
+     "0",
+     false
+    ],
+    [
+     "Asistencias",
+     "1",
+     true
+    ],
+    [
+     "Toques",
+     "59",
+     false
+    ],
+    [
+     "Pases precisos",
+     "33/40 (82%)",
+     false
+    ],
+    [
+     "Duelos ganados",
+     "6/9 (67%)",
+     false
+    ],
+    [
+     "Duelos aéreos ganados",
+     "4/4 (100%)",
+     false
+    ],
+    [
+     "Recuperaciones",
+     "5",
+     false
+    ],
+    [
+     "Intercepciones",
+     "0",
+     false
+    ],
+    [
+     "Entradas",
+     "1",
+     false
+    ],
+    [
+     "Despejes",
+     "1",
+     false
+    ],
+    [
+     "Faltas cometidas",
+     "2",
+     false
+    ],
+    [
+     "Faltas recibidas",
+     "1",
+     false
+    ],
+    [
+     "Pérdidas de balón",
+     "1",
+     false
+    ],
+    [
+     "Tarjetas",
+     "1[A] · 0[R]",
+     false
+    ]
+   ],
+   "esperados": [
+    [
+     "ESPERADOS",
+     " "
+    ],
+    [
+     "Asistencias esperadas (xA)",
+     "0,51",
+     false
+    ],
+    [
+     "xG + xA",
+     "0,51",
+     false
+    ]
+   ],
+   "mas": [
+    [
+     "MÁS DEL PARTIDO",
+     " "
+    ],
+    [
+     "Ocasiones creadas",
+     "2",
+     false
+    ],
+    [
+     "Toques en el área rival",
+     "3",
+     false
+    ],
+    [
+     "Remates que tapó",
+     "0",
+     false
+    ],
+    [
+     "Pases largos precisos",
+     "1/1 (100%)",
+     false
+    ],
+    [
+     "Duelos en el piso",
+     "2/5 (40%)",
+     false
+    ]
+   ],
+   "perfil": {
+    "titulo": "PERFIL DE LATERAL",
+    "filas": [
+     [
+      "Duelos ganados",
+      "6/9 (67%)",
+      true
+     ],
+     [
+      "Centros precisos",
+      "0/3 (0%)",
+      false
+     ],
+     [
+      "Recuperaciones",
+      "5",
+      false
+     ],
+     [
+      "Pases al último tercio",
+      "5",
+      true
+     ],
+     [
+      "Lo regatearon",
+      "0",
+      false
+     ]
+    ]
+   }
+  }
+ }
+]
