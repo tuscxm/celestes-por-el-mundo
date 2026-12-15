@@ -7,53 +7,53 @@ Cuando hay infografías nuevas (o un error), se abre un aviso en [Issues](../../
 Si a las 23:30 la revisión del día no llegó, GitHub también abre un aviso.
 Cerrá el aviso cuando la publiques o la descartes.
 
-**Última revisión:** 2026-12-14 18:28-03:00 (hora de Uruguay) · fechas 2026-12-13, 2026-12-14
+**Última revisión:** 2026-12-15 18:28-03:00 (hora de Uruguay) · fechas 2026-12-14, 2026-12-15
 
-- **Valverde** jugó 90' (titular, nota 8.1, de lateral derecho) en Real Madrid 5-0 Osasuna · LaLiga
-- Bernal: sin partido hoy ni ayer
-- Mouriño: sin partido hoy ni ayer
-- M. Araújo: sin partido hoy ni ayer
-- Á. Rodríguez: sin partido hoy ni ayer
-- González: sin partido hoy ni ayer
-- Cáceres: sin partido hoy ni ayer
-- Petit: sin partido hoy ni ayer
-- Bentancur: sin partido hoy ni ayer
-- Satriano: ya procesado · Real Sociedad 2-0 Getafe
-- Boselli: sin partido hoy ni ayer
-- J. Rodríguez: sin partido hoy ni ayer
-- Zalazar: sin partido hoy ni ayer
-- Merentiel: sin partido hoy ni ayer
-- Giménez: ya procesado · Deportivo A Coruña 1-1 Athletic Club
-- Amaro: sin partido hoy ni ayer
-- R. Araújo: sin partido hoy ni ayer
-- J. M. Sanabria: sin partido hoy ni ayer
-- Ugarte: sin partido hoy ni ayer
-- Canobbio: sin partido hoy ni ayer
-- Darwin: sin partido hoy ni ayer
-- F. Díaz: sin partido hoy ni ayer
-- Torreira: sin partido hoy ni ayer
-- Brizuela: sin partido hoy ni ayer
-- Barreiro: sin partido hoy ni ayer
-- Piquerez: sin partido hoy ni ayer
-- Matturro: sin partido hoy ni ayer
-- **Olivera** jugó 90' (titular, nota 7.3, de defensor central) en Napoli 1-1 Milan · Serie A
-- Varela: sin partido hoy ni ayer
-- Nández: sin partido hoy ni ayer
-- Bueno: sin partido hoy ni ayer
-- Pereira: sin partido hoy ni ayer
-- Marichal: sin partido hoy ni ayer
-- Barboza: sin partido hoy ni ayer
-- Olaza: sin partido hoy ni ayer
-- Fonseca: sin partido hoy ni ayer
-- E. Martínez: sin partido hoy ni ayer
-- De la Cruz: sin partido hoy ni ayer
-- Arrascaeta: sin partido hoy ni ayer
-- Pellistri: no jugó en PAOK Thessaloniki 1-2 Panathinaikos (no entró)
-- Rossi: sin partido hoy ni ayer
-- B. Rodríguez: sin partido hoy ni ayer
-- Damiani: sin partido hoy ni ayer
-- Aguirre: sin partido hoy ni ayer
-- Viñas: sin partido hoy ni ayer
+- Valverde: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Bernal: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Mouriño: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- M. Araújo: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Á. Rodríguez: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- González: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Cáceres: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Petit: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Bentancur: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Satriano: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Boselli: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- J. Rodríguez: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Zalazar: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Merentiel: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Giménez: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Amaro: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- R. Araújo: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- J. M. Sanabria: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Ugarte: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Canobbio: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Darwin: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- F. Díaz: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Torreira: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Brizuela: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Barreiro: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Piquerez: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Matturro: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Olivera: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Varela: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Nández: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Bueno: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Pereira: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Marichal: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Barboza: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Olaza: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Fonseca: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- E. Martínez: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- De la Cruz: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Arrascaeta: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Pellistri: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Rossi: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- B. Rodríguez: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Damiani: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Aguirre: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
+- Viñas: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
 
 ## Últimas infografías (274 en total, en [`salida/png/`](salida/png); datos en [`salida/json/`](salida/json) y textos del posteo en [`salida/txt/`](salida/txt), cada uno por jugador y por partido)
 
