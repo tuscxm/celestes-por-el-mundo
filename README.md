@@ -7,7 +7,7 @@ Cuando hay infografías nuevas (o un error), se abre un aviso en [Issues](../../
 Si a las 23:30 la revisión del día no llegó, GitHub también abre un aviso.
 Cerrá el aviso cuando la publiques o la descartes.
 
-**Última revisión:** 2026-12-17 18:28-03:00 (hora de Uruguay) · fechas 2026-12-16, 2026-12-17
+**Última revisión:** 2026-12-18 18:27-03:00 (hora de Uruguay) · fechas 2026-12-17, 2026-12-18
 
 - Valverde: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
 - Bernal: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`
