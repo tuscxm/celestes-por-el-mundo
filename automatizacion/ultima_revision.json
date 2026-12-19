@@ -1,8 +1,8 @@
 {
- "revisado": "2026-12-18T18:27-03:00",
+ "revisado": "2026-12-19T18:28-03:00",
  "fechas": [
-  "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "lineas": [
   "Valverde: ERROR al revisar (no se pudo consultar SofaScore) → `<HTTPError 403: 'Forbidden'>`",
